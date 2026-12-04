@@ -7,4 +7,4 @@ package server
 // away rather than a puzzle in another package's tests: without this the mock
 // silently lagged by SetRootInfoProvider and registry's tests stopped
 // compiling against it.
-//go:generate go run go.uber.org/mock/mockgen -package=server -destination=mock_server.go github.com/luxfi/vm/api/server Server
+//go:generate go run go.uber.org/mock/mockgen -package=server -destination=mock_server.go lux.network/vm/api/server Server

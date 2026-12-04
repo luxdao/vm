@@ -8,8 +8,8 @@ package rpc
 import (
 	"fmt"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
+	"lux.network/database"
+	"lux.network/ids"
 )
 
 // atomic_client_zap.go holds the two pieces of the plugin's Runtime that the

@@ -6,8 +6,8 @@ package atomic
 import (
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/ids"
+	"lux.network/database/memdb"
+	"lux.network/ids"
 )
 
 // apply_not_idempotent_test.go pins a property that callers have twice assumed the

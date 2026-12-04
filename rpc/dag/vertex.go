@@ -8,9 +8,9 @@ package dag
 import (
 	"context"
 
-	"github.com/luxfi/consensus/core/choices"
-	dagvertex "github.com/luxfi/consensus/engine/dag/vertex"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/core/choices"
+	dagvertex "lux.network/consensus/engine/dag/vertex"
+	"lux.network/ids"
 )
 
 // Vertex represents a vertex in the DAG with multiple parent references.

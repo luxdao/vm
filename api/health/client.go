@@ -7,7 +7,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/rpc"
+	"lux.network/rpc"
 )
 
 type Client struct {

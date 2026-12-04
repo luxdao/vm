@@ -10,10 +10,10 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/rpc"
-	"github.com/luxfi/vm/api"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/rpc"
+	"lux.network/vm/api"
 )
 
 var (

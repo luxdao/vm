@@ -12,27 +12,27 @@ import (
 
 	"github.com/gorilla/rpc/v2"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 
-	// "github.com/luxfi/consensus/networking/benchlist" // Unused
-	"github.com/luxfi/atomic"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/proto/p/signer"
-	"github.com/luxfi/upgrade"
-	"github.com/luxfi/util/json"
-	"github.com/luxfi/utxo/nftfx"
-	"github.com/luxfi/utxo/propertyfx"
-	"github.com/luxfi/utxo/secp256k1fx"
-	validators "github.com/luxfi/validators"
-	"github.com/luxfi/version"
-	"github.com/luxfi/vm/manager"
+	// "lux.network/consensus/networking/benchlist" // Unused
+	"lux.network/atomic"
+	"lux.network/constants"
+	"lux.network/log"
+	"lux.network/math/set"
+	"lux.network/proto/p/signer"
+	"lux.network/upgrade"
+	"lux.network/util/json"
+	"lux.network/utxo/nftfx"
+	"lux.network/utxo/propertyfx"
+	"lux.network/utxo/secp256k1fx"
+	validators "lux.network/validators"
+	"lux.network/version"
+	"lux.network/vm/manager"
 )
 
 // PeerInfo is the JSON wire shape for a peer in the Peers RPC reply. It is
 // the local owner of this shape; previously this type came from
-// github.com/luxfi/p2p/peer.Info, but that module is being archived per
+// lux.network/p2p/peer.Info, but that module is being archived per
 // LP-201. Field tags are stable across the rename.
 type PeerInfo struct {
 	IP             netip.AddrPort  `json:"ip"`

@@ -8,10 +8,10 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/version"
+	"lux.network/database"
+	"lux.network/ids"
+	"lux.network/runtime"
+	"lux.network/version"
 )
 
 // testVM is a test VM implementation for testing the registry

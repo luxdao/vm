@@ -10,13 +10,13 @@ import (
 	"net/http"
 	"path"
 
-	"github.com/luxfi/log"
+	"lux.network/log"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	vmcore "github.com/luxfi/vm"
-	"github.com/luxfi/vm/api/server"
-	"github.com/luxfi/vm/manager"
+	"lux.network/constants"
+	"lux.network/ids"
+	vmcore "lux.network/vm"
+	"lux.network/vm/api/server"
+	"lux.network/vm/manager"
 )
 
 var (

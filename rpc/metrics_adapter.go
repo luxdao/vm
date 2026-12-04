@@ -6,11 +6,11 @@
 package rpc
 
 import (
-	"github.com/luxfi/metric"
-	metricclient "github.com/luxfi/metric/client"
+	"lux.network/metric"
+	metricclient "lux.network/metric/client"
 )
 
-// nativeToPrometheusMetrics converts luxfi/metric MetricFamily to prometheus
+// nativeToPrometheusMetrics converts lux.network/metric MetricFamily to prometheus
 // client_model MetricFamily. Used when sending metrics over gRPC.
 func nativeToPrometheusMetrics(families []*metric.MetricFamily) []*metricclient.MetricFamily {
 	if families == nil {
@@ -122,7 +122,7 @@ func ptrUint64(u uint64) *uint64 {
 }
 
 // prometheusToNativeMetrics converts prometheus client_model MetricFamily to
-// luxfi/metric MetricFamily. This is needed because the vmpb protobuf uses
+// lux.network/metric MetricFamily. This is needed because the vmpb protobuf uses
 // prometheus client_model types directly, but our metric package uses its own types.
 func prometheusToNativeMetrics(promFamilies []*metricclient.MetricFamily) []*metric.MetricFamily {
 	if promFamilies == nil {

@@ -16,14 +16,14 @@ import (
 	"golang.org/x/net/http2"
 	"golang.org/x/net/http2/h2c"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/trace"
-	"github.com/luxfi/vm"
-	"github.com/luxfi/vm/api"
+	"lux.network/constants"
+	"lux.network/ids"
+	log "lux.network/log"
+	"lux.network/metric"
+	"lux.network/runtime"
+	"lux.network/trace"
+	"lux.network/vm"
+	"lux.network/vm/api"
 )
 
 const (

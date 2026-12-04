@@ -11,13 +11,13 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/mock/gomock"
+	"lux.network/mock/gomock"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/vm/api/server"
-	"github.com/luxfi/vm/manager/managermock"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/vm/api/server"
+	"lux.network/vm/manager/managermock"
 )
 
 var id = ids.GenerateTestID()

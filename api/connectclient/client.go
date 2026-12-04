@@ -8,7 +8,7 @@ import (
 
 	"connectrpc.com/connect"
 
-	"github.com/luxfi/vm/api/server"
+	"lux.network/vm/api/server"
 )
 
 var _ connect.Interceptor = (*SetRouteHeaderInterceptor)(nil)

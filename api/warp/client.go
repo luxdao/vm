@@ -6,9 +6,9 @@ package warp
 import (
 	"context"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/rpc"
-	"github.com/luxfi/vm/api"
+	"lux.network/ids"
+	"lux.network/rpc"
+	"lux.network/vm/api"
 )
 
 var _ Client = (*client)(nil)

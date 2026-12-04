@@ -13,13 +13,13 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
 
-	consensustest "github.com/luxfi/consensus/test/helpers"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/vm/chain"
-	"github.com/luxfi/vm/chain/blockmock"
-	"github.com/luxfi/vm/chain/blocktest"
+	consensustest "lux.network/consensus/test/helpers"
+	"lux.network/database/memdb"
+	"lux.network/ids"
+	"lux.network/runtime"
+	"lux.network/vm/chain"
+	"lux.network/vm/chain/blockmock"
+	"lux.network/vm/chain/blocktest"
 )
 
 var (

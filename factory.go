@@ -4,7 +4,7 @@
 package vm
 
 import (
-	"github.com/luxfi/log"
+	"lux.network/log"
 )
 
 // Factory creates new VM instances.

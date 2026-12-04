@@ -9,15 +9,15 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/cache"
-	"github.com/luxfi/cache/lru"
-	"github.com/luxfi/cache/metercacher"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/runtime"
-	vmchain "github.com/luxfi/vm/chain"
+	"lux.network/cache"
+	"lux.network/cache/lru"
+	"lux.network/cache/metercacher"
+	"lux.network/constants"
+	"lux.network/database"
+	"lux.network/ids"
+	"lux.network/metric"
+	"lux.network/runtime"
+	vmchain "lux.network/vm/chain"
 )
 
 func cachedBlockSize(_ ids.ID, bw *BlockWrapper) int {

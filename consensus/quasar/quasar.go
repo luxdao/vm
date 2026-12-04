@@ -10,9 +10,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/consensus/protocol/quasar"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
+	"lux.network/consensus/protocol/quasar"
+	"lux.network/ids"
+	"lux.network/log"
 )
 
 // Quasar is the gravitational center of Lux consensus.

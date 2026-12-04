@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 type manager struct {

@@ -1,5 +1,5 @@
 version: v1
-name: buf.build/luxfi/lux
+name: buf.build/luxdao/lux
 build:
   excludes: []
 breaking:

@@ -7,13 +7,13 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/mock/gomock"
+	"lux.network/mock/gomock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/manager"
-	"github.com/luxfi/vm/manager/managermock"
-	"github.com/luxfi/vm/registry/registrymock"
+	"lux.network/ids"
+	"lux.network/vm/manager"
+	"lux.network/vm/manager/managermock"
+	"lux.network/vm/registry/registrymock"
 )
 
 var (

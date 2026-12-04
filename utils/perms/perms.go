@@ -1,10 +1,10 @@
 // Package perms provides compatibility with old import path.
-// Deprecated: Use github.com/luxfi/filesystem/perms instead.
+// Deprecated: Use lux.network/filesystem/perms instead.
 package perms
 
-import "github.com/luxfi/filesystem/perms"
+import "lux.network/filesystem/perms"
 
-// Re-export constants from github.com/luxfi/filesystem/perms
+// Re-export constants from lux.network/filesystem/perms
 const (
 	ReadOnly         = perms.ReadOnly
 	ReadWrite        = perms.ReadWrite

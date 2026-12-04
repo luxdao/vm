@@ -23,9 +23,9 @@ import (
 	"fmt"
 	"net"
 
-	zapwire "github.com/luxfi/api/zap"
-	ids2 "github.com/luxfi/ids"
-	"github.com/luxfi/validators"
+	zapwire "lux.network/api/zap"
+	ids2 "lux.network/ids"
+	"lux.network/validators"
 )
 
 // ErrNoValidatorState is returned by a client whose node wired no handle.

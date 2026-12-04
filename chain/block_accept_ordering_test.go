@@ -5,8 +5,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/cache/lru"
+	"lux.network/ids"
+	"lux.network/cache/lru"
 )
 
 // errInnerAccept is the injected inner-VM failure.

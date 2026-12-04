@@ -7,8 +7,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/util/wrappers"
+	"lux.network/ids"
+	"lux.network/util/wrappers"
 )
 
 // Wire format
@@ -46,7 +46,7 @@ const CodecVersion = uint16(0)
 // Manager is the surface every wire-touching peer of this package needs.
 // It is the smallest method set that lets a caller serialize or parse
 // an atomic shared-memory record — no reflection registry, no
-// codec.Codec sub-interface, no legacy github.com/luxfi/codec import.
+// codec.Codec sub-interface, no legacy lux.network/codec import.
 //
 // The package singleton [Codec] implements [Manager].
 type Manager interface {

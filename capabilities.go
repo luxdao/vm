@@ -4,7 +4,7 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // BlockBuilder is an optional capability for VMs that build blocks.

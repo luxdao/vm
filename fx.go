@@ -3,7 +3,7 @@
 
 package vm
 
-import "github.com/luxfi/ids"
+import "lux.network/ids"
 
 // Fx is a feature extension for VMs
 type Fx struct {

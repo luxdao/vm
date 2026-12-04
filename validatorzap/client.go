@@ -7,9 +7,9 @@ import (
 	"context"
 	"fmt"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/validators"
+	zapwire "lux.network/api/zap"
+	"lux.network/ids"
+	"lux.network/validators"
 )
 
 // Client is a plugin-side validators.State backed by the node's handle.

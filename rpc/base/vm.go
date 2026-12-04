@@ -11,8 +11,8 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm"
+	"lux.network/ids"
+	"lux.network/vm"
 )
 
 // VM defines the common interface that all VM shapes must implement.
@@ -37,7 +37,7 @@ type VM interface {
 	Shutdown(context.Context) error
 
 	// SetState sets the VM's operational state.
-	// State values are defined in github.com/luxfi/vm (vm.State).
+	// State values are defined in lux.network/vm (vm.State).
 	SetState(context.Context, vm.State) error
 
 	// Version returns the VM's version string

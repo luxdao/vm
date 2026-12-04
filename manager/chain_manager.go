@@ -3,7 +3,7 @@
 
 package manager
 
-import "github.com/luxfi/ids"
+import "lux.network/ids"
 
 // ChainManager provides chain lookup and aliasing for VM APIs.
 // It is intentionally minimal and consensus-free.

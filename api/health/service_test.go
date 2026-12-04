@@ -8,12 +8,12 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
+	"lux.network/ids"
+	"lux.network/log"
 )
 
 func TestServiceResponses(t *testing.T) {

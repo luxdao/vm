@@ -9,13 +9,13 @@ import (
 	"fmt"
 	"path/filepath"
 
-	"github.com/luxfi/filesystem"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/resource"
-	"github.com/luxfi/vm/api/metrics"
-	"github.com/luxfi/vm/manager"
-	"github.com/luxfi/vm/rpc"
-	"github.com/luxfi/vm/rpc/runtime"
+	"lux.network/filesystem"
+	"lux.network/ids"
+	"lux.network/resource"
+	"lux.network/vm/api/metrics"
+	"lux.network/vm/manager"
+	"lux.network/vm/rpc"
+	"lux.network/vm/rpc/runtime"
 )
 
 var (

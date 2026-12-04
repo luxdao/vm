@@ -6,7 +6,7 @@ package metrics
 import (
 	"context"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 )
 
 type testGathererWithContext struct {

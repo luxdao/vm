@@ -31,10 +31,10 @@ import (
 	"fmt"
 	"net"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/chains/atomic"
+	zapwire "lux.network/api/zap"
+	"lux.network/database"
+	"lux.network/ids"
+	"lux.network/vm/chains/atomic"
 )
 
 var (

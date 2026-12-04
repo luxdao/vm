@@ -4,15 +4,15 @@
 package rpc
 
 import (
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/upgrade"
-	validators "github.com/luxfi/validators"
-	"github.com/luxfi/vm/api/metrics"
-	"github.com/luxfi/vm/chains/atomic"
-	"github.com/luxfi/warp"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/runtime"
+	"lux.network/upgrade"
+	validators "lux.network/validators"
+	"lux.network/vm/api/metrics"
+	"lux.network/vm/chains/atomic"
+	"lux.network/warp"
 )
 
 // Context is the node-specific context for RPC chain VM

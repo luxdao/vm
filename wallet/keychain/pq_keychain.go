@@ -10,14 +10,14 @@ import (
 	"errors"
 	"fmt"
 
-	// "github.com/luxfi/crypto/bls"      // TODO: Implement BLS support
-	// "github.com/luxfi/crypto/mlkem"    // TODO: Implement ML-KEM support
-	// "github.com/luxfi/crypto/corona" // TODO: Implement corona support
-	"github.com/luxfi/crypto/mldsa"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/crypto/slhdsa"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
+	// "lux.network/crypto/bls"      // TODO: Implement BLS support
+	// "lux.network/crypto/mlkem"    // TODO: Implement ML-KEM support
+	// "lux.network/crypto/corona" // TODO: Implement corona support
+	"lux.network/crypto/mldsa"
+	"lux.network/crypto/secp256k1"
+	"lux.network/crypto/slhdsa"
+	"lux.network/ids"
+	"lux.network/math/set"
 )
 
 var (

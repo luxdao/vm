@@ -15,8 +15,8 @@ import (
 	"os/exec"
 	"time"
 
-	"github.com/luxfi/version"
-	"github.com/luxfi/vm/rpc/runtime"
+	"lux.network/version"
+	"lux.network/vm/rpc/runtime"
 )
 
 // Bootstrap starts a VM as a subprocess after initialization completes and

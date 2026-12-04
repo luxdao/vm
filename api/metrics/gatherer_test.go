@@ -3,7 +3,7 @@
 
 package metrics
 
-import "github.com/luxfi/metric"
+import "lux.network/metric"
 
 var counterOpts = metric.CounterOpts{
 	Name: "counter",

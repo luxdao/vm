@@ -17,20 +17,20 @@ import (
 	"runtime/debug"
 	"sync"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/vm/validatorzap"
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/prefixdb"
-	"github.com/luxfi/database/zapdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/metric"
-	luxruntime "github.com/luxfi/runtime"
-	"github.com/luxfi/version"
-	"github.com/luxfi/vm/chain"
-	"github.com/luxfi/vm/chains/atomic/atomiczap"
-	"github.com/luxfi/vm/rpc/runtime"
+	zapwire "lux.network/api/zap"
+	"lux.network/vm/validatorzap"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
+	"lux.network/database/prefixdb"
+	"lux.network/database/zapdb"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/metric"
+	luxruntime "lux.network/runtime"
+	"lux.network/version"
+	"lux.network/vm/chain"
+	"lux.network/vm/chains/atomic/atomiczap"
+	"lux.network/vm/rpc/runtime"
 )
 
 // Serve starts the RPC Chain VM server using ZAP transport and performs a
@@ -112,7 +112,7 @@ func Serve(ctx context.Context, logger log.Logger, vm chain.ChainVM) (retErr err
 // the wrapped VM for it once at construction and, when present, advertises
 // CapQuasarExport at the Initialize handshake AND serves the MsgSetQuasarFinalized
 // / MsgQuasarHeight round-trips. The method set mirrors the node-side client
-// (github.com/luxfi/node/vms/rpcchainvm/zap.Client) so the two ends compose
+// (lux.network/node/vms/rpcchainvm/zap.Client) so the two ends compose
 // across the ZAP boundary. Absent it, the node keeps this chain Nova-only.
 type quasarExporter interface {
 	// SetLastQuasarFinalized records that the block at height reached ⅔-stake
@@ -170,7 +170,7 @@ type zapVMServer struct {
 // This is the ONLY way to stand up a real rpc server from outside the package:
 // newZAPVMServer is unexported, so without this a consumer can test its client
 // against a mock but never against the actual server. It existed through v1.2.7,
-// was dropped somewhere in the 1.3 line, and luxfi/node still calls it --
+// was dropped somewhere in the 1.3 line, and lux.network/node still calls it --
 // vms/rpcchainvm/zap/client_quasar_test.go:102 -- so that package failed to
 // build outright:
 //

@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/validators"
+	zapwire "lux.network/api/zap"
+	"lux.network/ids"
+	"lux.network/validators"
 )
 
 // fakeState is a node-side validator handle with known contents.

@@ -3,7 +3,7 @@
 
 package health
 
-import "github.com/luxfi/metric"
+import "lux.network/metric"
 
 type healthMetrics struct {
 	// failingChecks keeps track of the number of check failing

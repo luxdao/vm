@@ -9,13 +9,13 @@ import (
 	"sync"
 	"testing"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/vm/chain"
-	"github.com/luxfi/vm/chain/blocktest"
+	zapwire "lux.network/api/zap"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/vm/chain"
+	"lux.network/vm/chain/blocktest"
 )
 
 // syncableVM is a ChainVM that ALSO implements chain.StateSyncableVM, the

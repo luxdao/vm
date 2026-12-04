@@ -23,10 +23,10 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	block "github.com/luxfi/vm/chain"
-	"github.com/luxfi/vm/chain/blocktest"
+	"lux.network/database"
+	"lux.network/ids"
+	block "lux.network/vm/chain"
+	"lux.network/vm/chain/blocktest"
 )
 
 // TestState_ConcurrentParseAndVerifyAccept drives the exact call mix the ZAP server

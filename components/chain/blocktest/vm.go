@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/chain"
+	"lux.network/database"
+	"lux.network/ids"
+	"lux.network/vm/chain"
 )
 
 // VM is a test VM that can be used for testing

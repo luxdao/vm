@@ -1,10 +1,10 @@
 // Package secp256k1fx provides compatibility with old import path.
-// Deprecated: Use github.com/luxfi/utxo/secp256k1fx instead.
+// Deprecated: Use lux.network/utxo/secp256k1fx instead.
 package secp256k1fx
 
-import "github.com/luxfi/utxo/secp256k1fx"
+import "lux.network/utxo/secp256k1fx"
 
-// Re-export types from github.com/luxfi/utxo/secp256k1fx
+// Re-export types from lux.network/utxo/secp256k1fx
 type (
 	Credential     = secp256k1fx.Credential
 	Factory        = secp256k1fx.Factory

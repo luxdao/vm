@@ -4,8 +4,8 @@
 package quasar
 
 import (
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
+	"lux.network/ids"
+	"lux.network/log"
 )
 
 // SignatureType identifies the signature algorithm used

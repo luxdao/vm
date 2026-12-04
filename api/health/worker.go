@@ -12,10 +12,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/atomic"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/metric"
+	"lux.network/atomic"
+	"lux.network/log"
+	"lux.network/math/set"
+	"lux.network/metric"
 )
 
 var (

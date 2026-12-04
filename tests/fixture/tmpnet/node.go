@@ -19,10 +19,10 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	luxtls "github.com/luxfi/tls"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	"lux.network/log"
+	luxtls "lux.network/tls"
 )
 
 // Node represents a node in a local test network

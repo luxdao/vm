@@ -3,7 +3,7 @@
 
 package vm
 
-import "github.com/luxfi/consensus/engine/chain/block"
+import "lux.network/consensus/engine/chain/block"
 
 // MessageType is an alias for block.MessageType for compatibility.
 type MessageType = block.MessageType

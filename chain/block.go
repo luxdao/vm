@@ -7,7 +7,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/luxfi/runtime"
+	"lux.network/runtime"
 )
 
 var (

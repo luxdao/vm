@@ -6,11 +6,11 @@ package api
 import (
 	"encoding/json"
 
-	"github.com/luxfi/formatting"
+	"lux.network/formatting"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 
-	avajson "github.com/luxfi/util/json"
+	avajson "lux.network/util/json"
 )
 
 // This file contains structs used in arguments and responses in services

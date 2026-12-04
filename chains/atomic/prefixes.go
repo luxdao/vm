@@ -6,9 +6,9 @@ package atomic
 import (
 	"bytes"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/prefixdb"
-	"github.com/luxfi/ids"
+	"lux.network/database"
+	"lux.network/database/prefixdb"
+	"lux.network/ids"
 )
 
 var (

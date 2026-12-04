@@ -11,13 +11,13 @@ import (
 	"net"
 	"os"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/log"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/resource"
-	"github.com/luxfi/vm/manager"
-	"github.com/luxfi/vm/rpc/runtime"
-	"github.com/luxfi/vm/rpc/runtime/subprocess"
+	zapwire "lux.network/api/zap"
+	"lux.network/log"
+	"lux.network/metric"
+	"lux.network/resource"
+	"lux.network/vm/manager"
+	"lux.network/vm/rpc/runtime"
+	"lux.network/vm/rpc/runtime/subprocess"
 )
 
 var _ manager.Factory = (*factory)(nil)

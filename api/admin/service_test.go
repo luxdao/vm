@@ -7,18 +7,18 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/luxfi/formatting"
+	"lux.network/formatting"
 
-	"github.com/luxfi/mock/gomock"
+	"lux.network/mock/gomock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	vmmanager "github.com/luxfi/vm/manager"
-	"github.com/luxfi/vm/manager/managermock"
-	"github.com/luxfi/vm/registry/registrymock"
+	"lux.network/database/memdb"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
+	vmmanager "lux.network/vm/manager"
+	"lux.network/vm/manager/managermock"
+	"lux.network/vm/registry/registrymock"
 )
 
 type loadVMsTest struct {

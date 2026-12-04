@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/version"
-	"github.com/luxfi/vm/rpc/runtime"
+	"lux.network/version"
+	"lux.network/vm/rpc/runtime"
 )
 
 var _ runtime.Initializer = (*initializer)(nil)

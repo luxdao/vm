@@ -7,8 +7,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/luxfi/runtime"
-	vmchain "github.com/luxfi/vm/chain"
+	"lux.network/runtime"
+	vmchain "lux.network/vm/chain"
 )
 
 var (

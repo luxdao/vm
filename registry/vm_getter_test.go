@@ -8,17 +8,17 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/mock/gomock"
+	"lux.network/mock/gomock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/filesystem"
-	"github.com/luxfi/filesystem/filesystemmock"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/resource"
-	"github.com/luxfi/vm/manager"
-	"github.com/luxfi/vm/manager/managermock"
+	"lux.network/filesystem"
+	"lux.network/filesystem/filesystemmock"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/metric"
+	"lux.network/resource"
+	"lux.network/vm/manager"
+	"lux.network/vm/manager/managermock"
 )
 
 var (

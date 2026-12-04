@@ -6,7 +6,7 @@ package admin
 import (
 	"context"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 var _ database.KeyValueReader = (*KeyValueReader)(nil)

@@ -9,14 +9,14 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	block "github.com/luxfi/vm/chain"
-	"github.com/luxfi/vm/chain/blocktest"
+	"lux.network/crypto/hash"
+	"lux.network/database"
+	"lux.network/ids"
+	block "lux.network/vm/chain"
+	"lux.network/vm/chain/blocktest"
 )
 
 const (

@@ -8,10 +8,10 @@ import (
 	"net/netip"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/proto/p/signer"
-	"github.com/luxfi/rpc"
-	"github.com/luxfi/upgrade"
+	"lux.network/ids"
+	"lux.network/proto/p/signer"
+	"lux.network/rpc"
+	"lux.network/upgrade"
 )
 
 type Client struct {

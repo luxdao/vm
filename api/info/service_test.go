@@ -8,12 +8,12 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/luxfi/mock/gomock"
+	"lux.network/mock/gomock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/vm/manager/managermock"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/vm/manager/managermock"
 )
 
 var errTest = errors.New("non-nil error")

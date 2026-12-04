@@ -7,8 +7,8 @@ Go package for Lux blockchain virtual machines. Provides the core interfaces and
 ## Package Information
 
 - **Type**: go
-- **Module**: github.com/luxfi/vm
-- **Repository**: github.com/luxfi/vm
+- **Module**: lux.network/vm
+- **Repository**: lux.network/vm
 
 ## Build System
 
@@ -94,7 +94,7 @@ go list -deps ./rpc | grep grpc  # Must be empty
 
 ## ZAP Wire Protocol
 
-The ZAP (Zero-copy App Proto) transport uses a binary wire protocol from `github.com/luxfi/api/zap`:
+The ZAP (Zero-copy App Proto) transport uses a binary wire protocol from `lux.network/api/zap`:
 
 ### Handshake Protocol
 
@@ -152,7 +152,7 @@ zapwire.ErrorInternal                → anything else
 ## Integration with Lux Ecosystem
 
 This package is part of the Lux blockchain ecosystem:
-- GitHub: https://github.com/luxfi
+- GitHub: https://github.com/luxdao
 - Docs: https://docs.lux.network
 
 ---

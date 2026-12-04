@@ -15,10 +15,10 @@ import (
 	reflect "reflect"
 	time "time"
 
-	ids "github.com/luxfi/ids"
-	runtime "github.com/luxfi/runtime"
-	vm "github.com/luxfi/vm"
-	chain "github.com/luxfi/vm/chain"
+	ids "lux.network/ids"
+	runtime "lux.network/runtime"
+	vm "lux.network/vm"
+	chain "lux.network/vm/chain"
 	gomock "go.uber.org/mock/gomock"
 )
 

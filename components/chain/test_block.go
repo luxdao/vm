@@ -7,8 +7,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/components/state"
+	"lux.network/ids"
+	"lux.network/vm/components/state"
 )
 
 // TestBlock is a test implementation of Block

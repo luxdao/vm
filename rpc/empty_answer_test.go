@@ -8,10 +8,10 @@ import (
 	"errors"
 	"testing"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/vm/chain"
+	zapwire "lux.network/api/zap"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/vm/chain"
 )
 
 // emptyVM answers every block-returning call the way the contract forbids: no

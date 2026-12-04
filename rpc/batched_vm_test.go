@@ -13,12 +13,12 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/components/chain/blocktest"
+	"lux.network/database"
+	"lux.network/database/memdb"
+	"lux.network/ids"
+	"lux.network/vm/components/chain/blocktest"
 
-	"github.com/luxfi/vm/chain"
+	"lux.network/vm/chain"
 )
 
 var (

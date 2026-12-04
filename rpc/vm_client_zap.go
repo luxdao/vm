@@ -13,14 +13,14 @@ import (
 	"net/url"
 	"time"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/resource"
-	"github.com/luxfi/vm/chain"
-	"github.com/luxfi/vm/rpc/runtime"
+	zapwire "lux.network/api/zap"
+	"lux.network/database"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/metric"
+	"lux.network/resource"
+	"lux.network/vm/chain"
+	"lux.network/vm/rpc/runtime"
 )
 
 // ZAPClient implements the VM interface over ZAP transport

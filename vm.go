@@ -5,8 +5,8 @@ package vm
 import (
 	"context"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/ids"
 )
 
 // VM defines the minimal interface for a virtual machine.

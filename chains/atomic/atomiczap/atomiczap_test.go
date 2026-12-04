@@ -10,11 +10,11 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/database/prefixdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/chains/atomic"
-	"github.com/luxfi/vm/chains/atomic/atomiczap"
+	"lux.network/database/memdb"
+	"lux.network/database/prefixdb"
+	"lux.network/ids"
+	"lux.network/vm/chains/atomic"
+	"lux.network/vm/chains/atomic/atomiczap"
 )
 
 // seam stands up the real thing: one atomic.Memory, two per-chain handles out of

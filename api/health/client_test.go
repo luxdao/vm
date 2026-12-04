@@ -10,7 +10,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/rpc"
+	"lux.network/rpc"
 )
 
 type mockClient struct {

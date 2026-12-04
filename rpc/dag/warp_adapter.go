@@ -6,11 +6,11 @@
 package dag
 
 import (
-	pwarp "github.com/luxfi/proto/p/warp"
-	"github.com/luxfi/warp"
+	pwarp "lux.network/proto/p/warp"
+	"lux.network/warp"
 )
 
-// protocolWarpSignerAdapter wraps a warp.Signer (from github.com/luxfi/warp)
+// protocolWarpSignerAdapter wraps a warp.Signer (from lux.network/warp)
 // and adapts it to protocol/p/warp.Signer interface.
 type protocolWarpSignerAdapter struct {
 	inner warp.Signer

@@ -10,9 +10,9 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/runtime"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/runtime"
 )
 
 var (

@@ -9,12 +9,12 @@ import (
 
 	"github.com/gorilla/rpc/v2"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/util/json"
-	"github.com/luxfi/vm/api"
-	"github.com/luxfi/vm/manager"
-	"github.com/luxfi/warp"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/util/json"
+	"lux.network/vm/api"
+	"lux.network/vm/manager"
+	"lux.network/warp"
 )
 
 type Service struct {

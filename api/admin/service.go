@@ -15,19 +15,19 @@ import (
 
 	"github.com/gorilla/rpc/v2"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/database"
-	"github.com/luxfi/filesystem/perms"
-	"github.com/luxfi/formatting"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/metric/profiler"
-	"github.com/luxfi/util/json"
-	"github.com/luxfi/vm/api"
-	"github.com/luxfi/vm/api/server"
-	"github.com/luxfi/vm/manager"
-	"github.com/luxfi/vm/registry"
+	"lux.network/constants"
+	"lux.network/database"
+	"lux.network/filesystem/perms"
+	"lux.network/formatting"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
+	"lux.network/metric/profiler"
+	"lux.network/util/json"
+	"lux.network/vm/api"
+	"lux.network/vm/api/server"
+	"lux.network/vm/manager"
+	"lux.network/vm/registry"
 )
 
 const (

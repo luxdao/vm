@@ -6,12 +6,12 @@ package atomic_test
 import (
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/database/prefixdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/chains/atomic/atomictest"
+	"lux.network/database/memdb"
+	"lux.network/database/prefixdb"
+	"lux.network/ids"
+	"lux.network/vm/chains/atomic/atomictest"
 
-	. "github.com/luxfi/vm/chains/atomic"
+	. "lux.network/vm/chains/atomic"
 )
 
 func TestSharedMemory(t *testing.T) {

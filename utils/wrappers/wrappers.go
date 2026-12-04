@@ -1,10 +1,10 @@
 // Package wrappers provides compatibility with old import path.
-// Deprecated: Use github.com/luxfi/util/wrappers instead.
+// Deprecated: Use lux.network/util/wrappers instead.
 package wrappers
 
-import "github.com/luxfi/util/wrappers"
+import "lux.network/util/wrappers"
 
-// Re-export types from github.com/luxfi/util/wrappers
+// Re-export types from lux.network/util/wrappers
 type (
 	Errs   = wrappers.Errs
 	Packer = wrappers.Packer

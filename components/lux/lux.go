@@ -1,10 +1,10 @@
 // Package lux provides compatibility with old import path.
-// Deprecated: Use github.com/luxfi/utxo instead.
+// Deprecated: Use lux.network/utxo instead.
 package lux
 
-import "github.com/luxfi/utxo"
+import "lux.network/utxo"
 
-// Re-export types from github.com/luxfi/utxo
+// Re-export types from lux.network/utxo
 type (
 	Asset              = utxo.Asset
 	BaseTx             = utxo.BaseTx

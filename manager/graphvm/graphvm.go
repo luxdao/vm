@@ -7,7 +7,7 @@ package graphvm
 import (
 	"context"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 // GConfig represents GraphVM configuration.

@@ -385,7 +385,7 @@ curl -X POST --data '{
 ### `info.getTxFee`
 
 <Callout type="warn">
-Deprecated as of [v1.12.2](https://github.com/luxfi/node/releases/tag/v1.12.2).
+Deprecated as of [v1.12.2](https://github.com/luxdao/node/releases/tag/v1.12.2).
 </Callout>
 
 Get the fees of the network.

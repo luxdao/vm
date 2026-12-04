@@ -7,9 +7,9 @@ import (
 	"errors"
 	"fmt"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/validators"
+	zapwire "lux.network/api/zap"
+	"lux.network/ids"
+	"lux.network/validators"
 )
 
 // ErrMalformedFrame is a frame whose own header contradicts its length.

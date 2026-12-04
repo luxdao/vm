@@ -7,10 +7,10 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/version"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/ids"
+	"lux.network/runtime"
+	"lux.network/version"
 )
 
 // VersionInfo is an alias for version.Application for compatibility.
@@ -27,7 +27,7 @@ type Message = block.Message
 type Fx = block.Fx
 
 // Block is an alias for consensus/engine/chain/block.Block for compatibility.
-// New code should use github.com/luxfi/consensus/engine/chain/block.Block directly.
+// New code should use lux.network/consensus/engine/chain/block.Block directly.
 type Block = block.Block
 
 // Epoch is an alias for block.Epoch for compatibility.

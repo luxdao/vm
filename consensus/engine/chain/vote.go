@@ -3,7 +3,7 @@
 
 package chain
 
-import "github.com/luxfi/ids"
+import "lux.network/ids"
 
 // Vote constants for consensus message handling.
 //

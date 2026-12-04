@@ -6,7 +6,7 @@ package chain
 import (
 	"errors"
 
-	"github.com/luxfi/consensus/engine/chain/block"
+	"lux.network/consensus/engine/chain/block"
 )
 
 var (

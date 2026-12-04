@@ -10,7 +10,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // TestCodec_IDPair_WireFormat verifies the byte layout of a [2]ids.ID

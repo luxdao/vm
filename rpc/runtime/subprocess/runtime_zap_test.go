@@ -14,7 +14,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/vm/rpc/runtime"
+	"lux.network/vm/rpc/runtime"
 )
 
 // TestBootstrapRefusesAnUnsetLog holds the logger guard to surviving the case

@@ -6,7 +6,7 @@ package health
 import (
 	"net/http"
 
-	"github.com/luxfi/log"
+	"lux.network/log"
 )
 
 type Service struct {

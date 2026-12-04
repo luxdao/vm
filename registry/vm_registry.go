@@ -6,8 +6,8 @@ package registry
 import (
 	"context"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/manager"
+	"lux.network/ids"
+	"lux.network/vm/manager"
 )
 
 var _ VMRegistry = (*vmRegistry)(nil)

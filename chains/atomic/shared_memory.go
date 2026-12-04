@@ -4,10 +4,10 @@
 package atomic
 
 import (
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/util"
+	"lux.network/database"
+	"lux.network/database/versiondb"
+	"lux.network/ids"
+	"lux.network/util"
 )
 
 var _ SharedMemory = (*sharedMemory)(nil)

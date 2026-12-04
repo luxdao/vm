@@ -9,9 +9,9 @@ import (
 
 	"github.com/gorilla/rpc/v2"
 
-	"github.com/luxfi/log"
+	"lux.network/log"
 
-	avajson "github.com/luxfi/util/json"
+	avajson "lux.network/util/json"
 )
 
 // NewGetAndPostHandler returns a health handler that supports GET and jsonrpc

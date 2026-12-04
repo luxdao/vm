@@ -9,9 +9,9 @@ import (
 	"context"
 	"testing"
 
-	zapwire "github.com/luxfi/api/zap"
-	"github.com/luxfi/log"
-	"github.com/luxfi/vm/chain"
+	zapwire "lux.network/api/zap"
+	"lux.network/log"
+	"lux.network/vm/chain"
 )
 
 // baseVM embeds chain.ChainVM so it satisfies the full generic contract with no
